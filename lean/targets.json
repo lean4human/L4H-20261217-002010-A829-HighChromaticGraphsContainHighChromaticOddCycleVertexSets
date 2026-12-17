@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-002010-A829-HighChromaticGraphsContainHighChromaticOddCycleVertexSets",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "15b0f3254d53842cc97eee70620c567c3641e618922accc5e1beba86f85a5f3b",
+      "source": {
+        "revision": "fe622a43c8740b17c7341869051b1b3408ff8fc3",
+        "path": "README.md",
+        "sha256": "ee2207a03b5ef62f5c090846d402d711a26996e787a0d2687fe180344ed26246",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal"
+        ],
+        "locator": "Printed p. 84, Erdős and Hajnal’s question on the chromatic number spanned by an odd cycle, as located by Erdős Problems no. 640 under [Er97d, p. 84].",
+        "prior_credit": "Paul Erdős and András Hajnal posed the question. Erdős Problems records the three-color case. Raphael Steiner showed that the analogous path formulation is equivalent to the full question. 埃尔德什与哈伊瑙尔提出原问。Erdős Problems 记载了三色特例。拉斐尔·施泰纳证明了相应的路径表述与完整问题等价。"
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $k\\ge 3$, does there exist an integer threshold $N=N(k)\\ge 0$ such that every finite simple undirected graph $G$ with $\\chi(G)\\ge N$ contains an odd cycle $C$ satisfying $\\chi(G[V(C)])\\ge k$?",
+          "title": "Erdős and Hajnal’s question on odd cycles spanning high-chromatic subgraphs (Erdős Problem 640)",
+          "value": "The formal target asks for one threshold per desired chromatic number that works for all finite graphs. It makes the vertex set of the odd cycle and the ambient edges on that set explicit, so both a proof and a disproof address the full coloring question."
+        },
+        "zh": {
+          "statement": "对每个整数 $k\\ge 3$，是否存在整数阈值 $N=N(k)\\ge 0$，使得每个满足 $\\chi(G)\\ge N$ 的有限简单无向图 $G$ 都含有一个奇圈 $C$，满足 $\\chi(G[V(C)])\\ge k$？",
+          "title": "埃尔德什与哈伊瑙尔关于奇圈顶点诱导子图色数的问题（Erdős 第 640 题）",
+          "value": "形式化目标要求每个指定色数对应一个适用于所有有限图的阈值，并明确奇圈的顶点集与原图在该顶点集上的全部边。证明或反证均可直接回答整个着色问题。"
+        }
+      }
+    }
+  }
 }
